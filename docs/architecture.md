@@ -18,7 +18,7 @@ flowchart TD
     J --> L
     K --> L
     L --> M[Metrics: latency, source, confidence, cost units]
-    M --> N[/metrics/summary + /dashboard]
+    M --> N["/metrics/summary + /dashboard"]
 ```
 
 ## What this demonstrates
